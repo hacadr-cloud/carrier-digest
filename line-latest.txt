@@ -1,23 +1,20 @@
-📱 キャリア動向｜12/13(日)
+📱 キャリア動向｜12/14(月)
 ━━━━━━━━━━
 🔥 注目
-①株主優待で楽天モバイル30GBが最大1年無料
-②auサブスクパック5種、23日で新規受付終了
-③ソフトバンク5G SAカバー率9割、接続率に課題
+①ドコモショップでXRグラス発売 22.9万円から
+②楽天G株主優待 モバイル30GBが最大1年無料
+③楽天モバイル申し込み・MNPで約1時間の障害
 
 📲 新端末・メーカー
-・OPPO Find X10、17日発売で17.98万円から
-・INFOBAR ZERO、12月25日発売で予約好調
-・HONOR WIN RT2、電池1万2000mAh台
-・ソニー、写真の真正性証明サービスを拡大
+・OPPO Find X10 17日発売 2億画素×2
+・HONOR WIN RT2 電池1万2000mAh超え
+・INFOBAR ZERO 3.3万円 予約好調も課題あり
+・2027年iPhone上位機は4モデル説
 
 💰 料金・キャンペーン
-・Pixel 10a、PayPay5000円相当還元 1月12日まで
-・nubia S3、MNPで最大1.6万pt還元・実質9990円
-・認定中古iPhone 13/14が1万4800円から
-
-🏪 家電量販店
-・ビックカメラteppay20％還元、併用で最大35％
+・LINEMO 30GBプランが2カ月0円
+・Galaxy A25 5G MNPで一括4980円 1/4まで
+・Apple Watch S12 3.8万円引き 12/24まで
 
 📄 全文はこちら
-https://hacadr-cloud.github.io/carrier-digest/2026-12-13.html
+https://hacadr-cloud.github.io/carrier-digest/2026-12-14.html
