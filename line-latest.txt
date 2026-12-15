@@ -1,20 +1,24 @@
-📱 キャリア動向｜12/14(月)
+📱 キャリア動向｜12/15(火)
 ━━━━━━━━━━
 🔥 注目
-①ドコモショップでXRグラス発売 22.9万円から
-②楽天G株主優待 モバイル30GBが最大1年無料
-③楽天モバイル申し込み・MNPで約1時間の障害
+①iOS 27.3配信、Siri AIとヘルスケア刷新
+②楽天G株主優待、月30GB無料を継続
+③5G SA接続でイベントロゴ表示、国内初
 
 📲 新端末・メーカー
-・OPPO Find X10 17日発売 2億画素×2
-・HONOR WIN RT2 電池1万2000mAh超え
-・INFOBAR ZERO 3.3万円 予約好調も課題あり
-・2027年iPhone上位機は4モデル説
+・血圧計ウォッチ、15%薄型で7.7万円
+・ドコモショップでXRグラス販売開始
+・iPhone Air、2代目で打ち止めの観測
+・Galaxy Watchに睡眠など機能強化
 
 💰 料金・キャンペーン
-・LINEMO 30GBプランが2カ月0円
-・Galaxy A25 5G MNPで一括4980円 1/4まで
-・Apple Watch S12 3.8万円引き 12/24まで
+・MNPで最大約4.4万円引き、25日まで
+・Pixel 11 Pro XL実質最大13.4万円引き
+・Galaxy A25 5Gが一括4980円、1月4日まで
+
+🏪 家電量販店
+・teppay払いで20%還元、25日まで
+・iPhone Duo、量販店含め納期約1週間
 
 📄 全文はこちら
-https://hacadr-cloud.github.io/carrier-digest/2026-12-14.html
+https://hacadr-cloud.github.io/carrier-digest/2026-12-15.html
