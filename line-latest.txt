@@ -1,24 +1,23 @@
-📱 キャリア動向｜12/15(火)
+📱 キャリア動向｜12/16(水)
 ━━━━━━━━━━
 🔥 注目
-①iOS 27.3配信、Siri AIとヘルスケア刷新
-②楽天G株主優待、月30GB無料を継続
-③5G SA接続でイベントロゴ表示、国内初
+①KDDI、2027年から次世代5G設備を展開
+②5G SA調査でau、品質・信頼性の2冠
+③iPhone・Android間でeSIM直接転送
 
 📲 新端末・メーカー
-・血圧計ウォッチ、15%薄型で7.7万円
-・ドコモショップでXRグラス販売開始
-・iPhone Air、2代目で打ち止めの観測
-・Galaxy Watchに睡眠など機能強化
+・血圧計ウォッチ、15％薄型で7.7万円
+・au PAY連携の決済リング、2.48万円
+・iPhone Duoの納期、約1週間に短縮
+・Galaxy Watchに睡眠強化の新UI
 
 💰 料金・キャンペーン
-・MNPで最大約4.4万円引き、25日まで
-・Pixel 11 Pro XL実質最大13.4万円引き
-・Galaxy A25 5Gが一括4980円、1月4日まで
+・ソフトバンク年末セール、MNPで最大4.4万円引
+・認定中古iPhone 14がMNPで2.3万円
+・povo海外トッピング倍増、1月13日まで
 
 🏪 家電量販店
-・teppay払いで20%還元、25日まで
-・iPhone Duo、量販店含め納期約1週間
+・ビックカメラでteppay20％還元、25日まで
 
 📄 全文はこちら
-https://hacadr-cloud.github.io/carrier-digest/2026-12-15.html
+https://hacadr-cloud.github.io/carrier-digest/2026-12-16.html
