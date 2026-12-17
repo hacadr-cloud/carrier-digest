@@ -1,23 +1,24 @@
-📱 キャリア動向｜12/16(水)
+📱 キャリア動向｜12/17(木)
 ━━━━━━━━━━
 🔥 注目
-①KDDI、2027年から次世代5G設備を展開
-②5G SA調査でau、品質・信頼性の2冠
-③iPhone・Android間でeSIM直接転送
+①ドコモ5G SA障害、延べ約495万人で補償なし
+②KDDI、AI基地局など2027年に品質強化
+③アップルとマイクロン、5Gモデム用メモリー共同開発
 
 📲 新端末・メーカー
-・血圧計ウォッチ、15％薄型で7.7万円
-・au PAY連携の決済リング、2.48万円
-・iPhone Duoの納期、約1週間に短縮
-・Galaxy Watchに睡眠強化の新UI
+・OPPO Find X10発売、IIJでMNP15.98万円〜
+・モトローラ新折りたたみ、CES 2027で発表
+・Huawei薄型Mate 90 Air、7型・6500mAh
+・中古スマホ年間首位は販売iPhone 14
 
 💰 料金・キャンペーン
-・ソフトバンク年末セール、MNPで最大4.4万円引
-・認定中古iPhone 14がMNPで2.3万円
-・povo海外トッピング倍増、1月13日まで
+・ソフトバンク年末セール、MNP最大約4.4万円引き
+・Y!mobile認定中古iPhone 13がMNP1.48万円
+・auのDAZNパック等5プラン、12/23受付終了
 
 🏪 家電量販店
-・ビックカメラでteppay20％還元、25日まで
+・ビックカメラteppay20%還元、12/25まで
+・ベスト電器、クアラルンプールに12/18開業
 
 📄 全文はこちら
-https://hacadr-cloud.github.io/carrier-digest/2026-12-16.html
+https://hacadr-cloud.github.io/carrier-digest/2026-12-17.html
